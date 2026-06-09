@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">వార్డ్ 20 ఫిర్యాదు</string>
+    <string name="app_name_en">Ward 20 Grievance</string>
+    <string name="register_title">మీ వివరాలు నమోదు చేయండి</string>
+    <string name="name_hint">మీ పేరు...</string>
+    <string name="phone_hint">9876543210</string>
+    <string name="register_btn">నమోదు చేయండి</string>
+    <string name="send_btn">ఫిర్యాదు పంపండి / Send Complaint</string>
+    <string name="record_prompt">నొక్కి మాట్లాడండి / Press &amp; speak your complaint</string>
+    <string name="recording">రికార్డింగ్ జరుగుతోంది... / Recording — tap to stop</string>
+    <string name="record_done">ఫిర్యాదు రికార్డ్ అయింది / Recording complete — play or re-record</string>
+    <string name="success_title">ఫిర్యాదు పంపబడింది!</string>
+    <string name="new_complaint">మరొక ఫిర్యాదు / New Complaint</string>
+    <string name="select_street">— వీధి ఎంచుకోండి / Select street —</string>
+    <string name="settings_title">సెట్టింగ్స్ / Settings</string>
+    <string name="history_title">ఫిర్యాదు చరిత్ర / History</string>
+    <string name="change_user">మార్చు</string>
+    <string name="mic_permission_rationale">మీ ఫిర్యాదు రికార్డ్ చేయడానికి మైక్రోఫోన్ అవసరం. / Microphone permission is needed to record your complaint.</string>
+    <string name="phone_share_note">మీ ఫోన్ నంబర్ ఫిర్యాదుతో పంపబడుతుంది. / Your number will be shared with the complaint.</string>
+
+    <string name="timer_zero">0:00</string>
+    <string name="press_and_speak">నొక్కి మాట్లాడండి / Press &amp; speak your complaint</string>
+    <string name="ref_format">Ref: %s</string>
+    <string name="recording_in_progress">రికార్డింగ్ జరుగుతోంది... / Recording — tap to stop</string>
+    <string name="recording_complete">ఫిర్యాదు రికార్డ్ అయింది / Recording complete — play or re-record</string>
+    <string name="timer_format">%1$d:%2$02d</string>
+    <string name="phone_format">+91 %s</string>
+
+    <string name="btn_send_otp">OTP పంపండి / Send OTP</string>
+    <string name="btn_verify_register">నమోదు చేయండి / Register</string>
+</resources>

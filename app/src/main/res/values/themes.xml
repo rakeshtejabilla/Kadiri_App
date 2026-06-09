@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Ward20Grievance" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/clay</item>
+        <item name="colorPrimaryVariant">@color/bark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/ochre</item>
+        <item name="colorOnSecondary">@color/soil</item>
+        <item name="android:windowBackground">@color/soil</item>
+        <item name="android:statusBarColor">@color/bark</item>
+        <item name="android:navigationBarColor">@color/soil</item>
+        <item name="android:textColor">@color/pale</item>
+    </style>
+
+    <!-- ActionBar theme for Settings / History screens -->
+    <style name="Theme.Ward20Grievance.ActionBar" parent="Theme.Ward20Grievance">
+        <item name="windowActionBar">true</item>
+        <item name="windowNoTitle">false</item>
+        <item name="actionBarStyle">@style/Ward20ActionBar</item>
+        <item name="colorPrimary">@color/bark</item>
+    </style>
+
+    <style name="Ward20ActionBar" parent="Widget.AppCompat.ActionBar">
+        <item name="background">@color/bark</item>
+        <item name="titleTextStyle">@style/Ward20ActionBarTitle</item>
+        <item name="elevation">0dp</item>
+    </style>
+
+    <style name="Ward20ActionBarTitle" parent="TextAppearance.AppCompat.Widget.ActionBar.Title">
+        <item name="android:textColor">@color/pale</item>
+        <item name="android:textSize">17sp</item>
+    </style>
+</resources>
