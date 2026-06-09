@@ -1,0 +1,6 @@
+com.ward20.grievance.test.app-jetified-core-1.5.0-0 C:\Users\billa\.gradle\caches\transforms-3\1ea189953ae42253e7bcb004e3101252\transformed\jetified-core-1.5.0\res
+com.ward20.grievance.test.app-jetified-annotation-experimental-1.3.0-1 C:\Users\billa\.gradle\caches\transforms-3\55ad8ab1556954c38d621789326c4ac1\transformed\jetified-annotation-experimental-1.3.0\res
+com.ward20.grievance.test.app-androidTest-2 C:\Users\billa\Downloads\Ward20GrievanceApp\app\build\generated\res\resValues\androidTest\debug
+com.ward20.grievance.test.app-mergeDebugAndroidTestResources-3 C:\Users\billa\Downloads\Ward20GrievanceApp\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.ward20.grievance.test.app-mergeDebugAndroidTestResources-4 C:\Users\billa\Downloads\Ward20GrievanceApp\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.ward20.grievance.test.app-merged_res-5 C:\Users\billa\Downloads\Ward20GrievanceApp\app\build\intermediates\merged_res\debugAndroidTest

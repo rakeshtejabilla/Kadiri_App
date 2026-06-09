@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/soil">
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycler_history"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="12dp"
+        android:clipToPadding="false" />
+
+    <TextView
+        android:id="@+id/tv_empty"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:text="ఇంకా ఫిర్యాదులు లేవు\nNo complaints yet"
+        android:textSize="16sp"
+        android:textColor="@color/muted"
+        android:gravity="center"
+        android:lineSpacingMultiplier="1.5"
+        android:visibility="gone" />
+
+</FrameLayout>

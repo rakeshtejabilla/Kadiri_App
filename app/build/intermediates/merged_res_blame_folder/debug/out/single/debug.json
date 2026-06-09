@@ -1,0 +1,150 @@
+[
+    {
+        "merged": "com.ward20.grievance.app-merged_res-34:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.ward20.grievance.app-main-36:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.ward20.grievance.app-merged_res-34:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.ward20.grievance.app-main-36:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.ward20.grievance.app-merged_res-34:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.ward20.grievance.app-main-36:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.ward20.grievance.app-merged_res-34:/drawable_bg_btn_send.xml.flat",
+        "source": "com.ward20.grievance.app-main-36:/drawable/bg_btn_send.xml"
+    },
+    {
+        "merged": "com.ward20.grievance.app-merged_res-34:/layout_item_history.xml.flat",
+        "source": "com.ward20.grievance.app-main-36:/layout/item_history.xml"
+    },
+    {
+        "merged": "com.ward20.grievance.app-merged_res-34:/drawable_bg_status_error.xml.flat",
+        "source": "com.ward20.grievance.app-main-36:/drawable/bg_status_error.xml"
+    },
+    {
+        "merged": "com.ward20.grievance.app-merged_res-34:/drawable_ic_mic.xml.flat",
+        "source": "com.ward20.grievance.app-main-36:/drawable/ic_mic.xml"
+    },
+    {
+        "merged": "com.ward20.grievance.app-merged_res-34:/layout_spinner_dropdown_item.xml.flat",
+        "source": "com.ward20.grievance.app-main-36:/layout/spinner_dropdown_item.xml"
+    },
+    {
+        "merged": "com.ward20.grievance.app-merged_res-34:/drawable_bg_record_btn.xml.flat",
+        "source": "com.ward20.grievance.app-main-36:/drawable/bg_record_btn.xml"
+    },
+    {
+        "merged": "com.ward20.grievance.app-merged_res-34:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.ward20.grievance.app-main-36:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.ward20.grievance.app-merged_res-34:/drawable_bg_chip.xml.flat",
+        "source": "com.ward20.grievance.app-main-36:/drawable/bg_chip.xml"
+    },
+    {
+        "merged": "com.ward20.grievance.app-merged_res-34:/drawable_bg_btn_primary.xml.flat",
+        "source": "com.ward20.grievance.app-main-36:/drawable/bg_btn_primary.xml"
+    },
+    {
+        "merged": "com.ward20.grievance.app-merged_res-34:/drawable_bg_stop_icon.xml.flat",
+        "source": "com.ward20.grievance.app-main-36:/drawable/bg_stop_icon.xml"
+    },
+    {
+        "merged": "com.ward20.grievance.app-merged_res-34:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.ward20.grievance.app-main-36:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.ward20.grievance.app-merged_res-34:/drawable_bg_status_loading.xml.flat",
+        "source": "com.ward20.grievance.app-main-36:/drawable/bg_status_loading.xml"
+    },
+    {
+        "merged": "com.ward20.grievance.app-merged_res-34:/drawable_ic_history.xml.flat",
+        "source": "com.ward20.grievance.app-main-36:/drawable/ic_history.xml"
+    },
+    {
+        "merged": "com.ward20.grievance.app-merged_res-34:/drawable_bg_card.xml.flat",
+        "source": "com.ward20.grievance.app-main-36:/drawable/bg_card.xml"
+    },
+    {
+        "merged": "com.ward20.grievance.app-merged_res-34:/drawable_ic_settings.xml.flat",
+        "source": "com.ward20.grievance.app-main-36:/drawable/ic_settings.xml"
+    },
+    {
+        "merged": "com.ward20.grievance.app-merged_res-34:/layout_activity_main.xml.flat",
+        "source": "com.ward20.grievance.app-main-36:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.ward20.grievance.app-merged_res-34:/drawable_ic_launcher.xml.flat",
+        "source": "com.ward20.grievance.app-main-36:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "com.ward20.grievance.app-merged_res-34:/layout_activity_settings.xml.flat",
+        "source": "com.ward20.grievance.app-main-36:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "com.ward20.grievance.app-merged_res-34:/drawable_bg_spinner.xml.flat",
+        "source": "com.ward20.grievance.app-main-36:/drawable/bg_spinner.xml"
+    },
+    {
+        "merged": "com.ward20.grievance.app-merged_res-34:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.ward20.grievance.app-main-36:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.ward20.grievance.app-merged_res-34:/layout_activity_history.xml.flat",
+        "source": "com.ward20.grievance.app-main-36:/layout/activity_history.xml"
+    },
+    {
+        "merged": "com.ward20.grievance.app-merged_res-34:/drawable_bg_input.xml.flat",
+        "source": "com.ward20.grievance.app-main-36:/drawable/bg_input.xml"
+    },
+    {
+        "merged": "com.ward20.grievance.app-merged_res-34:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.ward20.grievance.app-main-36:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.ward20.grievance.app-merged_res-34:/drawable_bg_success_tick.xml.flat",
+        "source": "com.ward20.grievance.app-main-36:/drawable/bg_success_tick.xml"
+    },
+    {
+        "merged": "com.ward20.grievance.app-merged_res-34:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.ward20.grievance.app-main-36:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.ward20.grievance.app-merged_res-34:/drawable_bg_ward_badge.xml.flat",
+        "source": "com.ward20.grievance.app-main-36:/drawable/bg_ward_badge.xml"
+    },
+    {
+        "merged": "com.ward20.grievance.app-merged_res-34:/xml_network_security_config.xml.flat",
+        "source": "com.ward20.grievance.app-main-36:/xml/network_security_config.xml"
+    },
+    {
+        "merged": "com.ward20.grievance.app-merged_res-34:/font_noto_telugu.ttf.flat",
+        "source": "com.ward20.grievance.app-main-36:/font/noto_telugu.ttf"
+    },
+    {
+        "merged": "com.ward20.grievance.app-merged_res-34:/layout_spinner_item.xml.flat",
+        "source": "com.ward20.grievance.app-main-36:/layout/spinner_item.xml"
+    },
+    {
+        "merged": "com.ward20.grievance.app-merged_res-34:/drawable_bg_avatar.xml.flat",
+        "source": "com.ward20.grievance.app-main-36:/drawable/bg_avatar.xml"
+    },
+    {
+        "merged": "com.ward20.grievance.app-merged_res-34:/drawable_bg_preview.xml.flat",
+        "source": "com.ward20.grievance.app-main-36:/drawable/bg_preview.xml"
+    },
+    {
+        "merged": "com.ward20.grievance.app-merged_res-34:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.ward20.grievance.app-main-36:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.ward20.grievance.app-merged_res-34:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.ward20.grievance.app-main-36:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.ward20.grievance.app-merged_res-34:/drawable_bg_btn_outline.xml.flat",
+        "source": "com.ward20.grievance.app-main-36:/drawable/bg_btn_outline.xml"
+    }
+]

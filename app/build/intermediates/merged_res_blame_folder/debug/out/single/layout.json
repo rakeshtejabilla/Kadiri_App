@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.ward20.grievance.app-mergeDebugResources-33:/layout/item_history.xml",
+        "source": "com.ward20.grievance.app-main-36:/layout/item_history.xml"
+    },
+    {
+        "merged": "com.ward20.grievance.app-mergeDebugResources-33:/layout/spinner_dropdown_item.xml",
+        "source": "com.ward20.grievance.app-main-36:/layout/spinner_dropdown_item.xml"
+    },
+    {
+        "merged": "com.ward20.grievance.app-mergeDebugResources-33:/layout/spinner_item.xml",
+        "source": "com.ward20.grievance.app-main-36:/layout/spinner_item.xml"
+    },
+    {
+        "merged": "com.ward20.grievance.app-mergeDebugResources-33:/layout/activity_settings.xml",
+        "source": "com.ward20.grievance.app-main-36:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "com.ward20.grievance.app-mergeDebugResources-33:/layout/activity_history.xml",
+        "source": "com.ward20.grievance.app-main-36:/layout/activity_history.xml"
+    },
+    {
+        "merged": "com.ward20.grievance.app-mergeDebugResources-33:/layout/activity_main.xml",
+        "source": "com.ward20.grievance.app-main-36:/layout/activity_main.xml"
+    }
+]

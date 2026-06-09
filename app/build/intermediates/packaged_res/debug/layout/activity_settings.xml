@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/soil"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="FreedomBox Server URL"
+        android:textSize="13sp"
+        android:textColor="@color/muted"
+        android:layout_marginBottom="8dp"
+        android:layout_marginTop="16dp" />
+
+    <EditText
+        android:id="@+id/et_server_url"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_input"
+        android:textColor="@color/white"
+        android:textColorHint="@color/muted"
+        android:hint="http://freedombox.local:5050"
+        android:padding="12dp"
+        android:textSize="14sp"
+        android:inputType="textUri"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Enter the IP or hostname of your FreedomBox on the mesh WiFi.\nExample: http://192.168.1.100:5050"
+        android:textSize="12sp"
+        android:textColor="@color/muted"
+        android:lineSpacingMultiplier="1.5"
+        android:layout_marginBottom="28dp" />
+
+    <Button
+        android:id="@+id/btn_save_settings"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="సేవ్ చేయండి / Save"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:background="@drawable/bg_btn_primary" />
+
+    <TextView
+        android:id="@+id/tv_version"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Version 1.0"
+        android:textSize="12sp"
+        android:textColor="@color/muted"
+        android:gravity="center"
+        android:layout_marginTop="32dp" />
+
+</LinearLayout>

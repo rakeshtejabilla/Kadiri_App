@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="soil">#1a1a0e</color>
+    <color name="bark">#2d2a1e</color>
+    <color name="clay">#b5541c</color>
+    <color name="ochre">#d4882a</color>
+    <color name="leaf">#3a6641</color>
+    <color name="pale">#f0ead8</color>
+    <color name="muted">#a09880</color>
+    <color name="white">#fdf8f0</color>
+    <color name="danger">#c0392b</color>
+    <color name="card_border">#3a3520</color>
+    <color name="input_bg">#1a1a0e</color>
+</resources>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bark">#2d2a1e</color>
+    <color name="card_border">#3a3520</color>
+    <color name="clay">#b5541c</color>
+    <color name="danger">#c0392b</color>
+    <color name="input_bg">#1a1a0e</color>
+    <color name="leaf">#3a6641</color>
+    <color name="muted">#a09880</color>
+    <color name="ochre">#d4882a</color>
+    <color name="pale">#f0ead8</color>
+    <color name="soil">#1a1a0e</color>
+    <color name="white">#fdf8f0</color>
+    <string name="app_name">వార్డ్ 20 ఫిర్యాదు</string>
+    <string name="app_name_en">Ward 20 Grievance</string>
+    <string name="btn_send_otp">OTP పంపండి / Send OTP</string>
+    <string name="btn_verify_register">నమోదు చేయండి / Register</string>
+    <string name="change_user">మార్చు</string>
+    <string name="history_title">ఫిర్యాదు చరిత్ర / History</string>
+    <string name="mic_permission_rationale">మీ ఫిర్యాదు రికార్డ్ చేయడానికి మైక్రోఫోన్ అవసరం. / Microphone permission is needed to record your complaint.</string>
+    <string name="name_hint">మీ పేరు...</string>
+    <string name="new_complaint">మరొక ఫిర్యాదు / New Complaint</string>
+    <string name="phone_format">+91 %s</string>
+    <string name="phone_hint">9876543210</string>
+    <string name="phone_share_note">మీ ఫోన్ నంబర్ ఫిర్యాదుతో పంపబడుతుంది. / Your number will be shared with the complaint.</string>
+    <string name="press_and_speak">నొక్కి మాట్లాడండి / Press &amp; speak your complaint</string>
+    <string name="record_done">ఫిర్యాదు రికార్డ్ అయింది / Recording complete — play or re-record</string>
+    <string name="record_prompt">నొక్కి మాట్లాడండి / Press &amp; speak your complaint</string>
+    <string name="recording">రికార్డింగ్ జరుగుతోంది... / Recording — tap to stop</string>
+    <string name="recording_complete">ఫిర్యాదు రికార్డ్ అయింది / Recording complete — play or re-record</string>
+    <string name="recording_in_progress">రికార్డింగ్ జరుగుతోంది... / Recording — tap to stop</string>
+    <string name="ref_format">Ref: %s</string>
+    <string name="register_btn">నమోదు చేయండి</string>
+    <string name="register_title">మీ వివరాలు నమోదు చేయండి</string>
+    <string name="select_street">— వీధి ఎంచుకోండి / Select street —</string>
+    <string name="send_btn">ఫిర్యాదు పంపండి / Send Complaint</string>
+    <string name="settings_title">సెట్టింగ్స్ / Settings</string>
+    <string name="success_title">ఫిర్యాదు పంపబడింది!</string>
+    <string name="timer_format">%1$d:%2$02d</string>
+    <string name="timer_zero">0:00</string>
+    <style name="Theme.Ward20Grievance" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/clay</item>
+        <item name="colorPrimaryVariant">@color/bark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/ochre</item>
+        <item name="colorOnSecondary">@color/soil</item>
+        <item name="android:windowBackground">@color/soil</item>
+        <item name="android:statusBarColor">@color/bark</item>
+        <item name="android:navigationBarColor">@color/soil</item>
+        <item name="android:textColor">@color/pale</item>
+    </style>
+    <style name="Theme.Ward20Grievance.ActionBar" parent="Theme.Ward20Grievance">
+        <item name="windowActionBar">true</item>
+        <item name="windowNoTitle">false</item>
+        <item name="actionBarStyle">@style/Ward20ActionBar</item>
+        <item name="colorPrimary">@color/bark</item>
+    </style>
+    <style name="Ward20ActionBar" parent="Widget.AppCompat.ActionBar">
+        <item name="background">@color/bark</item>
+        <item name="titleTextStyle">@style/Ward20ActionBarTitle</item>
+        <item name="elevation">0dp</item>
+    </style>
+    <style name="Ward20ActionBarTitle" parent="TextAppearance.AppCompat.Widget.ActionBar.Title">
+        <item name="android:textColor">@color/pale</item>
+        <item name="android:textSize">17sp</item>
+    </style>
+</resources>
