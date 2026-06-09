@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"/>
+<meta name="theme-color" content="#1a1a0e"/>
+<meta name="mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-status-bar-style" content="black"/>
+<title>ఫిర్యాదు | Ward 20</title>
+<link rel="manifest" href="/static/manifest.json"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;600;700&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet"/>
+<style>
+  :root {
+    --soil:   #1a1a0e;
+    --bark:   #2d2a1e;
+    --clay:   #b5541c;
+    --ochre:  #d4882a;
+    --leaf:   #3a6641;
+    --pale:   #f0ead8;
+    --muted:  #a09880;
+    --white:  #fdf8f0;
+    --danger: #c0392b;
+    --r: 14px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+  body {
+    font-family: 'Noto Sans Telugu', sans-serif;
+    background: var(--soil);
+    color: var(--white);
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow-x: hidden;
+  }
+
+  /* ── HEADER ── */
+  header {
+    width: 100%;
+    background: var(--bark);
+    border-bottom: 2px solid var(--clay);
+    padding: 16px 20px 12px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    position: sticky; top: 0; z-index: 10;
+  }
+  .ward-badge {
+    background: var(--clay);
+    color: var(--white);
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 20px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  header h1 { font-size: 18px; font-weight: 700; color: var(--pale); line-height: 1.2; }
+  header h1 small { display: block; font-size: 11px; font-weight: 400; color: var(--muted); margin-top: 1px; }
+
+  /* ── SCREENS ── */
+  .screen { width: 100%; max-width: 440px; padding: 24px 20px 100px; flex: 1; }
+
+  /* ── CARDS ── */
+  .card {
+    background: var(--bark);
+    border: 1px solid #3a3520;
+    border-radius: var(--r);
+    padding: 20px;
+    margin-bottom: 16px;
+  }
+  .card-title {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--ochre);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  /* ── INPUTS ── */
+  label { font-size: 13px; color: var(--muted); display: block; margin-bottom: 6px; }
+  input, select {
+    width: 100%;
+    background: var(--soil);
+    border: 1.5px solid #3a3520;
+    border-radius: 8px;
+    color: var(--white);
+    font-family: 'Noto Sans Telugu', sans-serif;
+    font-size: 15px;
+    padding: 11px 14px;
+    margin-bottom: 14px;
+    outline: none;
+    transition: border-color 0.2s;
+    -webkit-appearance: none;
+  }
+  input:focus, select:focus { border-color: var(--clay); }
+  select option { background: var(--bark); }
+
+  .phone-row {
+    display: flex;
+    gap: 8px;
+    align-items: flex-start;
+  }
+  .country-code {
+    width: 68px;
+    flex-shrink: 0;
+    color: var(--muted);
+    text-align: center;
+  }
+  .phone-row input { margin-bottom: 14px; }
+
+  /* ── REGISTER BTN ── */
+  .btn-primary {
+    width: 100%;
+    background: var(--clay);
+    color: var(--white);
+    border: none;
+    border-radius: 10px;
+    font-family: 'Noto Sans Telugu', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 14px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+    letter-spacing: 0.02em;
+  }
+  .btn-primary:active { background: #9c4617; transform: scale(0.98); }
+  .btn-primary:disabled { background: #4a3020; color: var(--muted); cursor: not-allowed; transform: none; }
+
+  /* ── USER CHIP ── */
+  .user-chip {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--soil);
+    border: 1px solid #3a3520;
+    border-radius: 30px;
+    padding: 8px 14px 8px 8px;
+    margin-bottom: 20px;
+  }
+  .user-avatar {
+    width: 34px; height: 34px;
+    background: var(--clay);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 15px; font-weight: 700;
+    flex-shrink: 0;
+  }
+  .user-info { flex: 1; min-width: 0; }
+  .user-name { font-size: 14px; font-weight: 600; color: var(--pale); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .user-phone { font-size: 11px; color: var(--muted); }
+  .change-user { font-size: 11px; color: var(--clay); cursor: pointer; flex-shrink: 0; }
+
+  /* ── STREET SELECT ── */
+  select.street-sel { font-size: 14px; }
+
+  /* ── RECORD BUTTON ── */
+  .record-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    padding: 10px 0 4px;
+  }
+  .record-btn {
+    width: 88px; height: 88px;
+    border-radius: 50%;
+    border: 3px solid var(--clay);
+    background: var(--soil);
+    cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    position: relative;
+    transition: all 0.2s;
+    flex-shrink: 0;
+  }
+  .record-btn svg { transition: all 0.2s; }
+  .record-btn:active { transform: scale(0.94); }
+  .record-btn.recording {
+    border-color: var(--danger);
+    animation: pulse-ring 1.5s ease-out infinite;
+  }
+  .record-btn.recording .mic-icon { display: none; }
+  .record-btn.recording .stop-icon { display: block; }
+  .record-btn .stop-icon { display: none; }
+
+  @keyframes pulse-ring {
+    0%   { box-shadow: 0 0 0 0 rgba(192, 57, 43, 0.5); }
+    70%  { box-shadow: 0 0 0 18px rgba(192, 57, 43, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(192, 57, 43, 0); }
+  }
+
+  .record-label {
+    font-size: 13px;
+    color: var(--muted);
+    text-align: center;
+    line-height: 1.4;
+  }
+  .record-label strong { display: block; color: var(--pale); font-size: 15px; margin-bottom: 2px; }
+  .record-label.active strong { color: var(--danger); }
+
+  /* ── TIMER ── */
+  .timer {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--ochre);
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.04em;
+    min-height: 40px;
+    display: flex;
+    align-items: center;
+  }
+  .timer.hidden { visibility: hidden; }
+
+  /* ── WAVEFORM ── */
+  .waveform {
+    width: 100%;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    min-height: 48px;
+  }
+  .wave-bar {
+    width: 3px;
+    background: var(--clay);
+    border-radius: 2px;
+    height: 6px;
+    transition: height 0.1s;
+    opacity: 0.5;
+  }
+  .waveform.active .wave-bar { opacity: 1; }
+
+  /* ── PREVIEW ── */
+  .preview-wrap {
+    background: var(--soil);
+    border: 1px solid #3a3520;
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin-top: 8px;
+    display: none;
+  }
+  .preview-wrap.visible { display: block; }
+  .preview-label { font-size: 11px; color: var(--ochre); margin-bottom: 6px; }
+  .preview-text { font-size: 14px; color: var(--pale); line-height: 1.6; }
+  audio { width: 100%; margin-top: 8px; accent-color: var(--clay); }
+
+  /* ── SUBMIT BTN ── */
+  .btn-send {
+    width: 100%;
+    background: var(--leaf);
+    color: var(--white);
+    border: none;
+    border-radius: 10px;
+    font-family: 'Noto Sans Telugu', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 14px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+    margin-top: 8px;
+    display: none;
+  }
+  .btn-send.visible { display: block; }
+  .btn-send:active { background: #2d5034; transform: scale(0.98); }
+  .btn-send:disabled { background: #2a3a2a; color: var(--muted); cursor: not-allowed; transform: none; }
+
+  /* ── STATUS ── */
+  .status-msg {
+    font-size: 13px;
+    padding: 10px 14px;
+    border-radius: 8px;
+    margin-top: 12px;
+    text-align: center;
+    display: none;
+  }
+  .status-msg.visible { display: block; }
+  .status-msg.error { background: rgba(192,57,43,0.15); color: #e07060; border: 1px solid rgba(192,57,43,0.3); }
+  .status-msg.loading { background: rgba(212,136,42,0.1); color: var(--ochre); border: 1px solid rgba(212,136,42,0.3); }
+
+  /* ── SUCCESS SCREEN ── */
+  #screen-success {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    text-align: center;
+    min-height: 60dvh;
+  }
+  #screen-success.active { display: flex; }
+  .success-tick {
+    width: 80px; height: 80px;
+    border-radius: 50%;
+    background: var(--leaf);
+    display: flex; align-items: center; justify-content: center;
+    animation: pop 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  }
+  @keyframes pop {
+    0%   { transform: scale(0); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+  }
+  .success-title { font-size: 22px; font-weight: 700; color: var(--pale); }
+  .success-sub   { font-size: 14px; color: var(--muted); line-height: 1.6; }
+  .success-ref   { font-size: 11px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .btn-new {
+    background: transparent;
+    color: var(--clay);
+    border: 1.5px solid var(--clay);
+    border-radius: 10px;
+    font-family: 'Noto Sans Telugu', sans-serif;
+    font-size: 15px;
+    padding: 12px 32px;
+    cursor: pointer;
+    transition: all 0.2s;
+    margin-top: 8px;
+  }
+  .btn-new:active { background: var(--clay); color: var(--white); }
+
+  /* ── DIVIDER ── */
+  .divider { border: none; border-top: 1px solid #2a2516; margin: 4px 0 16px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="ward-badge">Ward 20</div>
+  <h1>ఫిర్యాదు కేంద్రం <small>Grievance Centre · Kadhiri</small></h1>
+</header>
+
+<!-- ═══ SCREEN: REGISTER ═════════════════════════════════════════════ -->
+<div class="screen" id="screen-register">
+  <div class="card">
+    <div class="card-title">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+      మీ వివరాలు నమోదు చేయండి
+    </div>
+    <label>పూర్తి పేరు / Full Name</label>
+    <input type="text" id="reg-name" placeholder="మీ పేరు..." autocomplete="name"/>
+    <label>ఫోన్ నంబర్ / Phone Number</label>
+    <div class="phone-row">
+      <input class="country-code" type="text" value="+91" readonly/>
+      <input type="tel" id="reg-phone" placeholder="9876543210" maxlength="10" pattern="[0-9]{10}" inputmode="numeric"/>
+    </div>
+    <hr class="divider"/>
+    <p style="font-size:12px;color:var(--muted);margin-bottom:16px;line-height:1.5;">
+      మీ ఫోన్ నంబర్ ఫిర్యాదుతో పంపబడుతుంది.<br/>
+      <span style="color:#888;font-size:11px;">Your number will be shared with the complaint.</span>
+    </p>
+    <button class="btn-primary" id="btn-register" onclick="doRegister()">
+      నమోదు చేయండి &nbsp;→
+    </button>
+  </div>
+</div>
+
+<!-- ═══ SCREEN: COMPLAINT ════════════════════════════════════════════ -->
+<div class="screen" id="screen-complaint" style="display:none;">
+
+  <!-- User chip -->
+  <div class="user-chip">
+    <div class="user-avatar" id="chip-avatar">?</div>
+    <div class="user-info">
+      <div class="user-name" id="chip-name">—</div>
+      <div class="user-phone" id="chip-phone">—</div>
+    </div>
+    <span class="change-user" onclick="resetUser()">మార్చు / change</span>
+  </div>
+
+  <!-- Street -->
+  <div class="card">
+    <div class="card-title">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      మీ వీధి / Your Street
+    </div>
+    <select id="street-sel" class="street-sel">
+      <option value="">— వీధి ఎంచుకోండి / Select street —</option>
+      {% for s in streets %}
+      <option value="{{ s }}">{{ s }}</option>
+      {% endfor %}
+    </select>
+  </div>
+
+  <!-- Record -->
+  <div class="card">
+    <div class="card-title">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 1a3 3 0 00-3 3v8a3 3 0 006 0V4a3 3 0 00-3-3z"/><path d="M19 10v2a7 7 0 01-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
+      మీ ఫిర్యాదు చెప్పండి
+    </div>
+
+    <div class="record-wrap">
+      <div class="timer hidden" id="timer">0:00</div>
+      <button class="record-btn" id="record-btn" onclick="toggleRecord()">
+        <!-- Mic icon -->
+        <svg class="mic-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--clay)" stroke-width="2.5" stroke-linecap="round">
+          <path d="M12 1a3 3 0 00-3 3v8a3 3 0 006 0V4a3 3 0 00-3-3z"/>
+          <path d="M19 10v2a7 7 0 01-14 0v-2"/>
+          <line x1="12" y1="19" x2="12" y2="23"/>
+          <line x1="8" y1="23" x2="16" y2="23"/>
+        </svg>
+        <!-- Stop icon -->
+        <svg class="stop-icon" width="28" height="28" viewBox="0 0 24 24" fill="var(--danger)" stroke="none">
+          <rect x="4" y="4" width="16" height="16" rx="3"/>
+        </svg>
+      </button>
+
+      <div class="record-label" id="record-label">
+        <strong>నొక్కి మాట్లాడండి</strong>
+        Press &amp; speak your complaint
+      </div>
+
+      <!-- Waveform bars -->
+      <div class="waveform" id="waveform">
+        <div class="wave-bar" id="wb0"></div>
+        <div class="wave-bar" id="wb1"></div>
+        <div class="wave-bar" id="wb2"></div>
+        <div class="wave-bar" id="wb3"></div>
+        <div class="wave-bar" id="wb4"></div>
+        <div class="wave-bar" id="wb5"></div>
+        <div class="wave-bar" id="wb6"></div>
+        <div class="wave-bar" id="wb7"></div>
+        <div class="wave-bar" id="wb8"></div>
+        <div class="wave-bar" id="wb9"></div>
+        <div class="wave-bar" id="wb10"></div>
+        <div class="wave-bar" id="wb11"></div>
+        <div class="wave-bar" id="wb12"></div>
+        <div class="wave-bar" id="wb13"></div>
+        <div class="wave-bar" id="wb14"></div>
+        <div class="wave-bar" id="wb15"></div>
+        <div class="wave-bar" id="wb16"></div>
+        <div class="wave-bar" id="wb17"></div>
+        <div class="wave-bar" id="wb18"></div>
+        <div class="wave-bar" id="wb19"></div>
+      </div>
+    </div>
+
+    <!-- Audio preview -->
+    <div class="preview-wrap" id="preview-wrap">
+      <div class="preview-label">🔊 మీ రికార్డింగ్ / Your recording</div>
+      <audio id="audio-preview" controls></audio>
+    </div>
+
+    <!-- Transcription preview -->
+    <div class="preview-wrap" id="transcript-preview" style="display:none;margin-top:8px;">
+      <div class="preview-label">📝 ఫిర్యాదు (text)</div>
+      <div class="preview-text" id="transcript-text"></div>
+    </div>
+  </div>
+
+  <!-- Status -->
+  <div class="status-msg" id="status-msg"></div>
+
+  <!-- Submit -->
+  <button class="btn-send" id="btn-send" onclick="submitComplaint()">
+    ఫిర్యాదు పంపండి &nbsp;→&nbsp; Send Complaint
+  </button>
+</div>
+
+<!-- ═══ SCREEN: SUCCESS ══════════════════════════════════════════════ -->
+<div class="screen" id="screen-success">
+  <div class="success-tick">
+    <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+  </div>
+  <div class="success-title">ఫిర్యాదు పంపబడింది!</div>
+  <div class="success-sub">
+    మీ ఫిర్యాదు వార్డు ప్రతినిధికి<br/>
+    WhatsApp ద్వారా పంపబడింది.<br/>
+    <span style="font-size:12px;color:#666;">Complaint sent via WhatsApp to the ward representative.</span>
+  </div>
+  <div class="success-ref" id="success-ref"></div>
+  <button class="btn-new" onclick="newComplaint()">మరొక ఫిర్యాదు / New Complaint</button>
+</div>
+
+<script>
+// ── STATE ────────────────────────────────────────────────────────────────────
+let mediaRecorder = null;
+let audioChunks   = [];
+let audioBlob     = null;
+let timerInterval = null;
+let analyser      = null;
+let animFrame     = null;
+let seconds       = 0;
+
+// ── REGISTRATION ─────────────────────────────────────────────────────────────
+function loadUser() {
+  const name  = localStorage.getItem("g_name");
+  const phone = localStorage.getItem("g_phone");
+  if (name && phone) {
+    showComplaintScreen(name, phone);
+  }
+}
+
+function doRegister() {
+  const name  = document.getElementById("reg-name").value.trim();
+  const phone = document.getElementById("reg-phone").value.trim();
+  if (!name) { alert("పేరు నమోదు చేయండి / Please enter your name"); return; }
+  if (!/^[0-9]{10}$/.test(phone)) { alert("సరైన 10-అంకెల ఫోన్ నంబర్ ఇవ్వండి"); return; }
+  localStorage.setItem("g_name", name);
+  localStorage.setItem("g_phone", phone);
+  showComplaintScreen(name, phone);
+}
+
+function showComplaintScreen(name, phone) {
+  document.getElementById("screen-register").style.display  = "none";
+  document.getElementById("screen-complaint").style.display = "block";
+  document.getElementById("screen-success").classList.remove("active");
+  const initials = name.split(" ").map(w => w[0] || "").slice(0,2).join("").toUpperCase();
+  document.getElementById("chip-avatar").textContent = initials || "?";
+  document.getElementById("chip-name").textContent   = name;
+  document.getElementById("chip-phone").textContent  = "+91 " + phone;
+}
+
+function resetUser() {
+  if (!confirm("మీ వివరాలు తొలగించాలా? / Clear saved info?")) return;
+  localStorage.removeItem("g_name");
+  localStorage.removeItem("g_phone");
+  location.reload();
+}
+
+// ── RECORD ───────────────────────────────────────────────────────────────────
+async function toggleRecord() {
+  if (!mediaRecorder || mediaRecorder.state === "inactive") {
+    await startRecord();
+  } else {
+    stopRecord();
+  }
+}
+
+async function startRecord() {
+  try {
+    const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+    const ctx    = new AudioContext();
+    const src    = ctx.createMediaStreamSource(stream);
+    analyser     = ctx.createAnalyser();
+    analyser.fftSize = 64;
+    src.connect(analyser);
+
+    audioChunks  = [];
+    audioBlob    = null;
+    mediaRecorder = new MediaRecorder(stream, { mimeType: getSupportedMime() });
+    mediaRecorder.ondataavailable = e => { if (e.data.size > 0) audioChunks.push(e.data); };
+    mediaRecorder.onstop = handleStop;
+    mediaRecorder.start(100);
+
+    document.getElementById("record-btn").classList.add("recording");
+    document.getElementById("record-label").classList.add("active");
+    document.getElementById("record-label").innerHTML =
+      "<strong>రికార్డింగ్ జరుగుతోంది...</strong>Recording — press to stop";
+    document.getElementById("preview-wrap").classList.remove("visible");
+    document.getElementById("btn-send").classList.remove("visible");
+    document.getElementById("transcript-preview").style.display = "none";
+    hideStatus();
+
+    seconds = 0;
+    document.getElementById("timer").textContent = "0:00";
+    document.getElementById("timer").classList.remove("hidden");
+    timerInterval = setInterval(() => {
+      seconds++;
+      const m = Math.floor(seconds / 60);
+      const s = String(seconds % 60).padStart(2, "0");
+      document.getElementById("timer").textContent = `${m}:${s}`;
+      if (seconds >= 90) stopRecord();
+    }, 1000);
+
+    animateWave();
+
+  } catch (e) {
+    showStatus("మైక్రోఫోన్ అనుమతి అవసరం / Microphone permission required", "error");
+  }
+}
+
+function stopRecord() {
+  if (mediaRecorder && mediaRecorder.state !== "inactive") {
+    mediaRecorder.stop();
+    mediaRecorder.stream.getTracks().forEach(t => t.stop());
+  }
+  clearInterval(timerInterval);
+  cancelAnimationFrame(animFrame);
+  document.getElementById("record-btn").classList.remove("recording");
+  document.getElementById("waveform").classList.remove("active");
+  document.getElementById("record-label").classList.remove("active");
+  document.getElementById("record-label").innerHTML =
+    "<strong>ఫిర్యాదు రికార్డ్ అయింది</strong>Recording complete — play or re-record";
+  document.querySelectorAll(".wave-bar").forEach(b => b.style.height = "6px");
+}
+
+function handleStop() {
+  const mime = getSupportedMime();
+  audioBlob = new Blob(audioChunks, { type: mime });
+  const url = URL.createObjectURL(audioBlob);
+  document.getElementById("audio-preview").src = url;
+  document.getElementById("preview-wrap").classList.add("visible");
+  document.getElementById("btn-send").classList.add("visible");
+}
+
+function getSupportedMime() {
+  const types = ["audio/webm;codecs=opus","audio/webm","audio/ogg;codecs=opus","audio/mp4"];
+  return types.find(t => MediaRecorder.isTypeSupported(t)) || "audio/webm";
+}
+
+// ── WAVEFORM ─────────────────────────────────────────────────────────────────
+function animateWave() {
+  const wf = document.getElementById("waveform");
+  wf.classList.add("active");
+  const data = new Uint8Array(analyser.frequencyBinCount);
+  const bars = document.querySelectorAll(".wave-bar");
+  const N    = bars.length;
+
+  function draw() {
+    analyser.getByteFrequencyData(data);
+    for (let i = 0; i < N; i++) {
+      const val = data[Math.floor(i * data.length / N)];
+      const h   = Math.max(6, Math.min(44, (val / 255) * 44));
+      bars[i].style.height = h + "px";
+    }
+    animFrame = requestAnimationFrame(draw);
+  }
+  draw();
+}
+
+// ── SUBMIT ───────────────────────────────────────────────────────────────────
+async function submitComplaint() {
+  const name   = localStorage.getItem("g_name");
+  const phone  = localStorage.getItem("g_phone");
+  const street = document.getElementById("street-sel").value;
+
+  if (!street) { showStatus("వీధి ఎంచుకోండి / Please select your street", "error"); return; }
+  if (!audioBlob) { showStatus("ముందుగా రికార్డ్ చేయండి / Please record your complaint first", "error"); return; }
+
+  const btn = document.getElementById("btn-send");
+  btn.disabled = true;
+  showStatus("పంపుతున్నాము... / Sending...", "loading");
+
+  const ext  = audioBlob.type.includes("ogg") ? "ogg" : audioBlob.type.includes("mp4") ? "mp4" : "webm";
+  const form = new FormData();
+  form.append("name",   name);
+  form.append("phone",  "+91" + phone);
+  form.append("street", street);
+  form.append("audio",  audioBlob, `complaint.${ext}`);
+
+  try {
+    const resp = await fetch("/submit", { method: "POST", body: form });
+    const data = await resp.json();
+    if (data.ok) {
+      // Show transcription briefly
+      if (data.transcription) {
+        document.getElementById("transcript-text").textContent = data.transcription;
+        document.getElementById("transcript-preview").style.display = "block";
+      }
+      setTimeout(() => showSuccess(data.transcription), 600);
+    } else {
+      showStatus(data.error || "తిరిగి ప్రయత్నించండి / Please try again", "error");
+      btn.disabled = false;
+    }
+  } catch (e) {
+    showStatus("నెట్‌వర్క్ లోపం / Network error — please try again", "error");
+    btn.disabled = false;
+  }
+}
+
+function showSuccess(transcription) {
+  document.getElementById("screen-complaint").style.display = "none";
+  const suc = document.getElementById("screen-success");
+  suc.classList.add("active");
+  const ref = new Date().toLocaleString("en-IN", { hour12: false });
+  document.getElementById("success-ref").textContent = "Ref: " + ref;
+}
+
+function newComplaint() {
+  audioBlob    = null;
+  audioChunks  = [];
+  seconds      = 0;
+  document.getElementById("screen-success").classList.remove("active");
+  document.getElementById("screen-complaint").style.display = "block";
+  document.getElementById("street-sel").value = "";
+  document.getElementById("preview-wrap").classList.remove("visible");
+  document.getElementById("btn-send").classList.remove("visible");
+  document.getElementById("btn-send").disabled = false;
+  document.getElementById("record-label").innerHTML =
+    "<strong>నొక్కి మాట్లాడండి</strong>Press &amp; speak your complaint";
+  document.getElementById("timer").classList.add("hidden");
+  document.getElementById("transcript-preview").style.display = "none";
+  hideStatus();
+}
+
+// ── STATUS ───────────────────────────────────────────────────────────────────
+function showStatus(msg, type) {
+  const el = document.getElementById("status-msg");
+  el.textContent = msg;
+  el.className = "status-msg visible " + type;
+}
+function hideStatus() {
+  document.getElementById("status-msg").className = "status-msg";
+}
+
+// ── INIT ─────────────────────────────────────────────────────────────────────
+loadUser();
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("/static/sw.js").catch(() => {});
+}
+</script>
+</body>
+</html>
