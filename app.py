@@ -2,7 +2,9 @@ import os
 import random
 import requests
 import psycopg2
+# from datetime import datetime, timedelta
 from datetime import datetime, timedelta
+from zoneinfo import ZoneInfo
 from flask import Flask, request, jsonify, render_template
 from openai import OpenAI
 from dotenv import load_dotenv
@@ -120,7 +122,8 @@ def send_whatsapp(message: str):
 
 # ── FORMAT MESSAGE ─────────────────────────────────────────────────
 def format_complaint(name, phone, street, text):
-    now = datetime.now().strftime("%d/%m/%Y %H:%M")
+    # now = datetime.now().strftime("%d/%m/%Y %H:%M")
+    now = datetime.now(ZoneInfo("Asia/Kolkata")).strftime("%d/%m/%Y %H:%M")
     return (
         f"📢 *Ward Complaint*\n"
         f"━━━━━━━━━━━━━━━━━━━\n"
