@@ -275,7 +275,16 @@ def history():
         print("HISTORY ERROR:", str(e))
         return jsonify({"ok": False, "error": str(e)}), 500
 
-# ── RUN ────────────────────────────────────────────────────────────
+# # ── RUN ────────────────────────────────────────────────────────────
+# if __name__ == "__main__":
+#     create_table_if_not_exists()
+#     app.run(host="0.0.0.0", port=5050, debug=True)
+
+
+# ── INITIALIZE DATABASE ────────────────────────────────────────────
+# This runs when Gunicorn imports the application on Render.
+create_table_if_not_exists()
+
+# ── RUN (Local Development Only) ───────────────────────────────────
 if __name__ == "__main__":
-    create_table_if_not_exists()
     app.run(host="0.0.0.0", port=5050, debug=True)
